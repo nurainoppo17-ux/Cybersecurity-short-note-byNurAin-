@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Website pribadi Nur Ain Hamka, mahasiswa Teknologi Informasi Unjaya. Catatan belajar teknologi informasi dan keamanan siber dengan semangat Hack4Defense.">
+<meta name="theme-color" content="#081a35">
+ <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<title>Cybersecurity Short Note by Nur’Ain</title>
+<style>
+:root{--navy:#081a35;--blue:#1769aa;--cyan:#35c5d8;--ink:#18263a;--muted:#617187;--paper:#f4f8fc;--white:#fff;--line:#e2eaf2;--shadow:0 18px 50px rgba(11,35,67,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.75}
+a{color:#0877b8;text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(8,26,53,.96);backdrop-filter:blur(12px);color:#fff;border-bottom:1px solid rgba(255,255,255,.1)}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{font-weight:800;letter-spacing:.2px;color:#fff;font-size:1.02rem}.brand span{color:var(--cyan)}nav{display:flex;gap:22px;flex-wrap:wrap}nav a{color:#dce9f8;font-size:.92rem;font-weight:600}
+.hero{background:radial-gradient(circle at 82% 22%,rgba(53,197,216,.23),transparent 25%),linear-gradient(125deg,#081a35 0%,#103c68 58%,#0b5878 100%);color:#fff;padding:86px 0 78px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:44px;align-items:center}.eyebrow{color:#83e6ee;text-transform:uppercase;letter-spacing:2px;font-weight:800;font-size:.76rem}.hero h1{font-size:clamp(2.5rem,6vw,4.6rem);line-height:1.08;letter-spacing:-2px;margin:16px 0}.hero p{color:#d7e7f6;font-size:1.08rem;max-width:650px}.hero strong{color:#fff}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:12px 19px;border-radius:999px;font-weight:750}.btn.primary{background:var(--cyan);color:#06213b}.btn.ghost{border:1px solid rgba(255,255,255,.45);color:#fff}
+.visual{min-height:290px;border:1px solid rgba(255,255,255,.2);border-radius:28px;background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.035));display:grid;place-items:center;position:relative;box-shadow:0 30px 70px rgba(0,0,0,.18)}.visual svg{width:min(88%,330px);height:auto}.float-tag{position:absolute;bottom:22px;left:22px;background:#fff;color:#12304d;padding:8px 13px;border-radius:10px;font-size:.8rem;font-weight:800}
+section{padding:76px 0}.section-head{max-width:720px;margin-bottom:30px}.kicker{font-size:.76rem;letter-spacing:1.8px;text-transform:uppercase;color:#0b88a5;font-weight:850}.section-head h2{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.2;margin:8px 0 12px;color:var(--navy)}.section-head p{color:var(--muted);margin:0}
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px}.profile-card,.info-card,.article-card{background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow)}.profile-card{padding:30px;background:linear-gradient(150deg,#fff,#edf8fc)}.profile-photo{width:100%;max-height:360px;object-fit:cover;object-position:center 25%;border-radius:18px;margin-bottom:18px;box-shadow:0 12px 30px rgba(11,35,67,.14)}.avatar{width:76px;height:76px;border-radius:22px;background:linear-gradient(140deg,#0c4675,#37bfd0);display:grid;place-items:center;color:#fff;font-size:1.8rem;font-weight:900}.profile-card h3{margin:18px 0 4px;font-size:1.35rem}.muted{color:var(--muted)}.info-card{padding:30px}.pill{display:inline-block;background:#e8f7fa;color:#08788d;padding:5px 11px;border-radius:99px;font-size:.78rem;font-weight:800;margin:3px 4px 3px 0}
+.article-list{display:grid;grid-template-columns:1fr 1fr;gap:22px}.article-card{overflow:hidden;display:flex;flex-direction:column}.art-top{padding:26px 27px 10px;background:linear-gradient(130deg,#eaf6fb,#f7fbff)}.art-number{font-size:.78rem;color:#0b8ba5;font-weight:900;letter-spacing:1.4px}.article-card h3{font-size:1.35rem;line-height:1.35;color:var(--navy);margin:9px 0}.article-card p{color:var(--muted);margin:0}.art-bottom{padding:18px 27px 25px;margin-top:auto}.read{font-weight:800}
+.article{background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(22px,4vw,48px);box-shadow:var(--shadow);margin:24px 0 40px}.article h2{font-size:clamp(1.8rem,4vw,2.55rem);line-height:1.2;color:var(--navy);margin:8px 0 16px}.article h3{color:#103d68;margin:30px 0 8px;font-size:1.35rem}.article p{margin:13px 0}.article .lead{font-size:1.08rem;color:#43556c}.article figure{margin:26px 0;padding:12px;border-radius:18px;background:linear-gradient(135deg,#0b2546,#116b85);color:#fff;text-align:center;overflow:hidden}.article figure img{display:block;width:100%;height:auto;max-height:560px;object-fit:cover;border-radius:12px}.article figure svg{width:min(100%,400px);height:auto}.article figcaption{font-size:.83rem;color:#d7edf3;margin-top:8px}.callout{border-left:4px solid var(--cyan);background:#eef9fb;padding:16px 20px;border-radius:0 12px 12px 0;margin:22px 0}.refs{background:#f4f8fc;border-radius:14px;padding:18px 22px;margin-top:28px}.refs li{margin:8px 0;overflow-wrap:anywhere}.note{font-size:.9rem;color:#6a7789}
+footer{background:#07172e;color:#c8d8e9;padding:36px 0}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-row strong{color:#fff}
+.article figure img{transition:transform .35s ease}.article figure img:hover{transform:scale(1.012)}
+@media(max-width:760px){.nav{align-items:flex-start;padding:15px 0;flex-direction:column}.hero{padding:60px 0}.hero-grid,.about-grid,.article-list{grid-template-columns:1fr}.visual{min-height:230px}section{padding:55px 0}.article{padding:22px}.hero h1{letter-spacing:-1px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#home">CYBERSECURITY <span>SHORT NOTE</span></a>
+  <nav aria-label="Navigasi utama">
+   <a href="#home">Home</a><a href="#about">About Me</a><a href="#articles">Artikel</a><a href="#contact">Kontak</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow">Nur’Ain · Teknologi Informasi · Unjaya</div>
+   <h1>Cybersecurity<br>Short Note</h1>
+   <p>Halo, saya <strong>Nur Ain Hamka</strong>, mahasiswa Program Studi Teknologi Informasi Universitas Jenderal Achmad Yani Yogyakarta. Ini adalah ruang digital untuk berbagi pengetahuan, mencatat proses belajar, dan mengenal keamanan siber lebih dekat.</p>
+   <div class="actions"><a class="btn primary" href="#articles">Baca Artikel</a><a class="btn ghost" href="#about">Kenali Saya</a></div>
+  </div>
+  <div class="visual" aria-label="Ilustrasi gembok keamanan digital">
+   <svg viewBox="0 0 360 280" role="img" aria-label="Ilustrasi perisai dan gembok">
+    <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#6be3ed"/><stop offset="1" stop-color="#1688bd"/></linearGradient></defs>
+    <circle cx="180" cy="135" r="112" fill="none" stroke="#76dce8" stroke-opacity=".25" stroke-width="2" stroke-dasharray="5 9"/>
+    <path d="M180 30 270 65v67c0 62-38 99-90 121-52-22-90-59-90-121V65z" fill="url(#g)" opacity=".95"/>
+    <path d="M180 49 251 77v54c0 48-27 78-71 98-44-20-71-50-71-98V77z" fill="#0b3156"/>
+    <rect x="132" y="119" width="96" height="75" rx="13" fill="#eafaff"/>
+    <path d="M151 120V98a29 29 0 0 1 58 0v22" fill="none" stroke="#eafaff" stroke-width="13" stroke-linecap="round"/>
+    <circle cx="180" cy="151" r="9" fill="#0b3156"/><path d="M180 159v16" stroke="#0b3156" stroke-width="7" stroke-linecap="round"/>
+    <path d="M44 110h35M281 166h35M64 205h28M268 76h25" stroke="#8ceaf0" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="48" cy="110" r="5" fill="#8ceaf0"/><circle cx="316" cy="166" r="5" fill="#8ceaf0"/>
+   </svg>
+   <div class="float-tag">HACK4DEFENSE · LEARN ETHICALLY</div>
+  </div>
+ </div>
+</section>
+
+<section id="about">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">About me</div><h2>Perjalanan belajar saya</h2><p>Ditulis oleh Nur'Ain, 18 Desember 2026</p></div>
+  <div class="about-grid">
+   <div class="profile-card">
+    <img class="profile-photo" src="about.webp" alt="Foto profil Nur Ain dengan latar bertema keamanan siber">
+    <h3>Nur Ain Hamka</h3>
+    <div class="muted">Mahasiswa Teknologi Informasi · Angkatan 2026</div>
+    <p>Saya tertarik mempelajari perkembangan teknologi informasi, terutama keamanan siber dan cara menjaga informasi digital.</p>
+    <span class="pill">Technology</span><span class="pill">Cyber Security</span><span class="pill">Learning</span>
+   </div>
+   <div class="info-card">
+    <h3 style="margin-top:0;color:#103d68">Salam kenal!</h3>
+    <p>Saya Nur Ain Hamka, biasa dipanggil Ain, mahasiswa semester 1 Program Studi Teknologi Informasi di Universitas Jenderal Achmad Yani Yogyakarta.</p>
+    <p>Saya suka membuat dan mengedit gambar, terutama desain poster yang feminin dan estetik. Saat ini, saya sedang belajar bagaimana desain dan keamanan dapat berjalan bersama: tampilan yang indah tetap harus memperhatikan keamanan serta melindungi penggunanya.</p>
+    <p>Blog ini merupakan tugas mata kuliah Pengantar Keamanan sekaligus langkah awal saya membangun portofolio digital. Melalui blog ini, saya ingin mendokumentasikan proses belajar, berbagi pengetahuan, dan terus mengembangkan kemampuan di bidang teknologi informasi dan keamanan siber.</p>
+    <p>Saya percaya bahwa kemampuan dapat berkembang melalui rasa ingin tahu, latihan, kesediaan untuk bertanya, dan sikap bertanggung jawab. Dalam bidang keamanan siber, pengetahuan teknis harus selalu disertai etika dan izin yang jelas.</p>
+    <div class="callout"><strong>Prinsip saya:</strong> belajar dengan tekun, menggunakan teknologi secara bijak, dan menjadikan ilmu sebagai sesuatu yang bermanfaat.</div>
+    <p><strong>Program Studi:</strong> <a href="https://ti.unjaya.ac.id/" target="_blank" rel="noopener">Teknologi Informasi Unjaya</a><br><strong>Instagram:</strong> <a href="https://www.instagram.com/nurainhmka/" target="_blank" rel="noopener">@nurainhmka ↗</a><br><strong>Tagline:</strong> Hack4Defense — Berkarya, Beretika, dan Berkontribusi.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="articles" style="background:#eaf1f8">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">Tulisan pilihan</div><h2>Artikel terbaru</h2><p>Dua tulisan tentang program studi, keamanan siber, dan pengalaman awal saya menjalani perkuliahan.</p></div>
+  <div class="article-list">
+   <article class="article-card">
+    <div class="art-top"><div class="art-number">ARTIKEL 01 · HACK4DEFENSE</div><h3>Mengenal Teknologi Informasi Unjaya dan Perannya dalam Pertahanan Siber Indonesia</h3><p>Mengenal keamanan siber, semangat Hack4Defense, dan kontribusi generasi muda dalam menjaga ruang digital Indonesia.</p></div>
+    <div class="art-bottom"><a class="read" href="#artikel-a">Baca artikel →</a></div>
+   </article>
+   <article class="article-card">
+    <div class="art-top"><div class="art-number">ARTIKEL 02 · CERITA MAHASISWA</div><h3>Cerita Awal Saya Menjadi Mahasiswa Teknologi Informasi Unjaya</h3><p>Refleksi tentang pilihan kuliah, pengalaman semester pertama, pembelajaran keamanan, dan harapan ke depan.</p></div>
+    <div class="art-bottom"><a class="read" href="#artikel-b">Baca artikel →</a></div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="artikel-a">
+ <div class="wrap">
+  <article class="article">
+   <div class="kicker">Artikel 01 · Teknologi Informasi & Keamanan Siber</div>
+   <h2>Hack4Defense: Mengenal Teknologi Informasi Unjaya dan Perannya dalam Pertahanan Siber Indonesia</h2>
+   <p class="lead">Perkembangan teknologi membawa banyak kemudahan, tetapi juga menghadirkan tantangan untuk menjaga keamanan data dan sistem. Melalui tulisan ini, saya mengenal lebih dekat peran pendidikan teknologi informasi dan semangat Hack4Defense.</p>
+   <figure>
+    <img src="artikel-a.webp" alt="Ilustrasi Hack4Defense, mahasiswa Teknologi Informasi Unjaya, dan pertahanan siber Indonesia">
+    <figcaption>Hack4Defense: teknologi informasi untuk membangun ruang digital Indonesia yang lebih aman.</figcaption>
+   </figure>
+   <h3>Pendahuluan</h3>
+   <p>Perkembangan teknologi informasi telah membawa perubahan besar dalam kehidupan manusia. Saat ini, banyak kegiatan dapat dilakukan dengan bantuan teknologi digital, mulai dari komunikasi, pendidikan, transaksi keuangan, hingga pelayanan publik. Internet membuat informasi lebih mudah diperoleh dan orang-orang dapat terhubung tanpa harus berada di tempat yang sama. Di balik kemudahan tersebut, terdapat tanggung jawab untuk menjaga keamanan perangkat, akun, jaringan, dan data yang digunakan.</p>
+   <p>Ancaman di ruang digital dapat muncul dalam berbagai bentuk, misalnya penipuan melalui pesan, pencurian akun, penyebaran perangkat lunak berbahaya, kebocoran data, atau gangguan terhadap layanan. Karena itu, keamanan siber menjadi bidang yang penting untuk dipahami. Keamanan siber bukan hanya urusan perusahaan teknologi atau pemerintah. Setiap pengguna internet memiliki peran untuk menjaga informasi dan menggunakan teknologi secara bertanggung jawab.</p>
+   <h3>Mengenal Universitas Jenderal Achmad Yani Yogyakarta</h3>
+   <p>Universitas Jenderal Achmad Yani Yogyakarta, yang dikenal dengan singkatan Unjaya, merupakan perguruan tinggi yang menyelenggarakan pendidikan tinggi di Daerah Istimewa Yogyakarta. Lingkungan perguruan tinggi menjadi tempat mahasiswa mengembangkan pengetahuan, keterampilan, karakter, dan kesiapan menghadapi perubahan di masyarakat. Salah satu bidang yang semakin dekat dengan kehidupan sehari-hari adalah teknologi informasi, karena hampir semua sektor memanfaatkan sistem digital.</p>
+   <p>Melalui pendidikan tinggi, mahasiswa tidak hanya diharapkan memahami teori, tetapi juga belajar berpikir kritis, bekerja sama, menyelesaikan masalah, dan menggunakan ilmu dengan etika. Keterampilan tersebut penting ketika teknologi digunakan untuk mendukung layanan publik, pendidikan, industri, maupun kepentingan nasional.</p>
+   <h3>Mengenal Program Studi Teknologi Informasi Unjaya</h3>
+   <p>Program Studi Teknologi Informasi Unjaya menjadi tempat mahasiswa mempelajari bidang yang berkaitan dengan pemanfaatan teknologi, sistem komputer, jaringan, informasi, dan keamanan. Saya tertarik mengenal program studi ini karena perkembangan teknologi selalu menghadirkan pengetahuan baru yang perlu dipelajari. Di dalam proses perkuliahan, mahasiswa perlu membangun dasar pemahaman secara bertahap, mulai dari konsep komputasi, logika, jaringan, hingga bagaimana sistem dan informasi dapat dikelola dengan baik.</p>
+   <p>Informasi resmi mengenai profil, kegiatan, dan program studi dapat dibaca melalui <a href="https://ti.unjaya.ac.id/" target="_blank" rel="noopener">website Program Studi Teknologi Informasi Unjaya</a>. Tautan tersebut saya sertakan sebagai rujukan utama agar pembaca dapat melihat informasi langsung dari sumber kampus, bukan hanya mengandalkan ringkasan dari tulisan pribadi ini.</p>
+   <h3>Mengapa Keamanan Siber Penting?</h3>
+   <p>Keamanan siber adalah upaya melindungi sistem, perangkat, jaringan, aplikasi, dan data dari akses atau tindakan yang tidak berwenang. Dalam keamanan informasi, ada tiga prinsip yang sering dijadikan dasar, yaitu kerahasiaan, integritas, dan ketersediaan. Kerahasiaan berarti informasi hanya dapat diakses oleh pihak yang memiliki hak. Integritas berarti data tetap akurat dan tidak diubah tanpa izin. Ketersediaan berarti sistem dan informasi dapat digunakan saat dibutuhkan.</p>
+   <p>Contoh penerapannya dapat ditemukan dalam kegiatan sederhana. Kita perlu menggunakan kata sandi yang kuat dan berbeda untuk akun penting, mengaktifkan autentikasi dua faktor jika tersedia, memperbarui perangkat lunak, memeriksa alamat situs sebelum memasukkan informasi, serta tidak sembarangan membuka lampiran atau tautan. Kita juga perlu berpikir sebelum membagikan data pribadi di media sosial. Kebiasaan kecil tersebut dapat membantu mengurangi risiko.</p>
+   <h3>Keamanan Siber dan Pertahanan Negara</h3>
+   <p>Di era digital, keamanan negara juga berkaitan dengan kemampuan menjaga sistem dan informasi yang mendukung kegiatan penting. Layanan komunikasi, administrasi, transportasi, energi, dan berbagai infrastruktur digital membutuhkan perlindungan agar tetap dapat berjalan. Gangguan terhadap sistem yang penting dapat berdampak luas kepada masyarakat dan penyelenggaraan negara.</p>
+   <p>Dalam Pedoman Pertahanan Siber, Kementerian Pertahanan menjelaskan pertahanan siber sebagai upaya menanggulangi serangan siber yang dapat mengganggu penyelenggaraan pertahanan negara. Kementerian Pertahanan juga memiliki Tim Tanggap Insiden Siber yang menyediakan layanan terkait penanganan insiden, pencegahan, dan pemulihan di lingkungannya. Hal ini menunjukkan bahwa pertahanan siber membutuhkan kebijakan, teknologi, koordinasi, serta sumber daya manusia yang kompeten dan berintegritas.</p>
+   <p>Dengan demikian, keamanan siber bukan sekadar kemampuan teknis. Bidang ini juga berkaitan dengan kesadaran risiko, tata kelola, kerja sama, dan tanggung jawab. Melindungi sistem harus dilakukan secara sah, terukur, dan sesuai kewenangan.</p>
+   <h3>Makna Hack4Defense bagi Saya</h3>
+   <p>Program Studi Teknologi Informasi Unjaya mengangkat semangat Hack4Defense. Saya memahami istilah tersebut sebagai ajakan untuk mengarahkan pengetahuan dan keterampilan teknologi bagi tujuan perlindungan serta pertahanan. Kata “hack” dalam konteks pembelajaran keamanan perlu ditempatkan dalam jalur yang etis, seperti pengujian yang memiliki izin, pembelajaran di laboratorium, dan pencarian cara memperbaiki kelemahan sistem secara bertanggung jawab.</p>
+   <p>Bagi saya, Hack4Defense bukan berarti menggunakan kemampuan teknologi untuk merugikan orang lain. Justru, semangat ini mengingatkan mahasiswa bahwa kemampuan harus disertai etika, izin, dan kesadaran terhadap dampak. Ilmu yang dipelajari di kampus diharapkan dapat memberikan manfaat bagi lingkungan sekitar dan Indonesia.</p>
+   <h3>Prospek Karier dan Peran Generasi Muda</h3>
+   <p>Pengetahuan teknologi informasi dapat menjadi bekal untuk berbagai jalur pekerjaan. Di bidang keamanan siber, beberapa peran yang dikenal antara lain analis keamanan, administrator atau engineer keamanan jaringan, analis forensik digital, penguji keamanan sistem yang berizin, serta konsultan keamanan informasi. Setiap peran memiliki tanggung jawab dan kebutuhan keterampilan yang berbeda. Karena itu, mahasiswa perlu terus belajar, berlatih secara legal, membangun portofolio, dan meningkatkan kemampuan komunikasi serta pemecahan masalah.</p>
+   <p>Generasi muda juga dapat berkontribusi tanpa harus menunggu menjadi ahli. Kita dapat menjaga akun sendiri, menghormati privasi orang lain, tidak menyebarkan informasi yang belum terverifikasi, melaporkan konten atau aktivitas mencurigakan melalui saluran yang tepat, dan mengajak lingkungan sekitar lebih sadar keamanan digital. Menurut saya, kebiasaan tersebut merupakan bagian dari budaya digital yang sehat.</p>
+   <h3>Penutup</h3>
+   <p>Program Studi Teknologi Informasi Unjaya memberi ruang bagi mahasiswa untuk mengenal perkembangan teknologi dan pentingnya keamanan siber. Semangat Hack4Defense mengingatkan saya bahwa ilmu teknologi sebaiknya digunakan untuk tujuan yang bermanfaat, dilakukan secara etis, dan memiliki tanggung jawab. Saya masih berada pada tahap awal pembelajaran, sehingga masih banyak hal yang perlu dipahami dan dilatih. Namun, saya ingin terus mengembangkan pengetahuan agar kelak dapat ikut berkontribusi dalam menjaga ruang digital Indonesia.</p>
+   <div class="callout"><strong>Hack4Defense:</strong> Berkarya, beretika, dan berkontribusi untuk pertahanan siber Indonesia.</div>
+   <div class="refs"><strong>Referensi Artikel A</strong><ol>
+    <li><a href="https://ti.unjaya.ac.id/" target="_blank" rel="noopener">Program Studi Teknologi Informasi Universitas Jenderal Achmad Yani Yogyakarta</a>.</li>
+    <li><a href="https://csirt.kemhan.go.id/portal/profil" target="_blank" rel="noopener">Tim Tanggap Insiden Siber Kementerian Pertahanan Republik Indonesia – Profil</a>.</li>
+    <li><a href="https://www.kemhan.go.id/itjen/wp-content/uploads/2017/05/Permenhan-No.-82-Tahun-2014-tentang-Pertahanan-Siber.pdf" target="_blank" rel="noopener">Kementerian Pertahanan RI. Pedoman Pertahanan Siber (Permenhan No. 82 Tahun 2014)</a>.</li>
+   </ol></div>
+  </article>
+ </div>
+</section>
+
+<section id="artikel-b" style="background:#eaf1f8">
+ <div class="wrap">
+  <article class="article">
+   <div class="kicker">Artikel 02 · Refleksi pengalaman mahasiswa</div>
+   <h2>Cerita Awal Saya Menjadi Mahasiswa Teknologi Informasi Unjaya</h2>
+   <p class="lead">Menjadi mahasiswa adalah awal dari perjalanan baru. Saya belajar menyesuaikan diri, memahami materi perkuliahan, dan mengenal tanggung jawab dalam menggunakan teknologi.</p>
+   <figure>
+    <img src="artikel-b.webp" alt="Ilustrasi mahasiswa Teknologi Informasi Unjaya belajar pemrograman Python dan keamanan siber">
+    <figcaption>Belajar pemrograman dan teknologi sebagai bagian dari perjalanan awal menjadi mahasiswa Teknologi Informasi.</figcaption>
+   </figure>
+   <h3>Pendahuluan</h3>
+   <p>Menjadi mahasiswa merupakan pengalaman baru yang membawa banyak cerita, pelajaran, dan tantangan. Bagi saya, masa perkuliahan bukan hanya tentang mengikuti kelas dan menyelesaikan tugas, tetapi juga tentang belajar mandiri, mengenal lingkungan baru, membangun pertemanan, serta menemukan hal-hal yang ingin saya kembangkan untuk masa depan.</p>
+   <p>Perkenalkan, saya Nur Ain Hamka, mahasiswa Program Studi Teknologi Informasi Universitas Jenderal Achmad Yani Yogyakarta angkatan 2026. Dalam artikel ini, saya ingin berbagi cerita tentang alasan memilih Yogyakarta dan Unjaya, ketertarikan saya pada Teknologi Informasi, serta pengalaman awal menjalani perkuliahan.</p>
+   <h3>Alasan Memilih Yogyakarta dan Unjaya</h3>
+   <p>Awal cerita saya bermula dari keinginan untuk melanjutkan pendidikan ke perguruan tinggi yang berada di kota besar. Yogyakarta menjadi salah satu kota yang sejak awal ingin saya tuju untuk melanjutkan pendidikan. Kebetulan, pada saat itu saya juga memiliki sepupu yang sedang melanjutkan sekolah di Yogyakarta. Hal tersebut membuat saya semakin yakin untuk memilih kota ini sebagai tempat memulai perjalanan baru.</p>
+   <p>Setelah memutuskan untuk kuliah di Yogyakarta, saya mulai mencari informasi tentang berbagai perguruan tinggi melalui media sosial dan sumber informasi lainnya. Saya melihat beberapa pilihan kampus dan membandingkan informasi yang tersedia. Hingga suatu waktu, saya menemukan poster atau iklan tentang Universitas Jenderal Achmad Yani Yogyakarta (Unjaya) di media sosial. Karena tertarik, saya kemudian mencari tahu lebih lanjut mengenai kampus dan program studi yang ditawarkan.</p>
+   <p>Dari proses mencari informasi tersebut, saya semakin mengenal Unjaya dan akhirnya memutuskan untuk melanjutkan pendidikan di kampus ini. Bagi saya, keputusan memilih perguruan tinggi merupakan langkah penting. Saya berharap pilihan ini dapat menjadi tempat untuk menambah ilmu, mengembangkan kemampuan, dan mendapatkan pengalaman baru. Informasi mengenai Program Studi Teknologi Informasi Unjaya juga dapat dilihat melalui <a href="https://ti.unjaya.ac.id/" target="_blank" rel="noopener">website resmi Teknologi Informasi Unjaya</a>.</p>
+   <h3>Mengapa Memilih Teknologi Informasi?</h3>
+   <p>Saya memilih Program Studi Teknologi Informasi karena sejak sebelumnya saya sudah memiliki ketertarikan pada hal-hal yang berhubungan dengan teknologi. Saya senang mencoba kegiatan seperti mendesain dan mengedit. Selain itu, saya juga sering merasa penasaran tentang bagaimana sebuah sistem dapat bekerja, bagaimana aplikasi dibuat, dan bagaimana data yang kita gunakan dapat disimpan serta dilindungi.</p>
+   <p>Rasa ingin tahu tersebut membuat saya ingin mempelajari teknologi dengan lebih dalam. Saya tidak ingin hanya menjadi pengguna teknologi, tetapi juga ingin memahami proses di baliknya. Saya tertarik mengetahui bagaimana cara kerja komputer dan jaringan, bagaimana sebuah program dibuat, serta bagaimana melindungi data agar tidak disalahgunakan. Menurut saya, Teknologi Informasi merupakan bidang yang luas dan terus berkembang, sehingga memberikan banyak kesempatan untuk belajar hal baru.</p>
+   <h3>Kesan Pertama dan Pengalaman Semester Pertama</h3>
+   <p>Kesan pertama saya sebagai mahasiswa Unjaya adalah sangat senang dan gembira. Saya mendapatkan kesempatan untuk bertemu dan mengenal teman-teman sekelas yang ramah, baik, asyik, dan menyenangkan. Berada di lingkungan baru membuat saya memiliki pengalaman untuk beradaptasi, membangun pertemanan, dan belajar bersama orang-orang dengan karakter yang berbeda.</p>
+   <p>Namun, perjalanan awal perkuliahan saya juga memiliki cerita yang tidak terlupakan. Baru satu hari mengikuti kegiatan perkuliahan, saya tiba-tiba jatuh sakit karena masalah lambung yang kambuh. Kondisi tersebut membuat saya harus menjalani perawatan di rumah sakit dan tidak dapat mengikuti perkuliahan selama beberapa hari. Tentu saja, keadaan itu membuat saya merasa sedih karena baru memulai kuliah tetapi sudah harus tertinggal beberapa materi.</p>
+   <p>Setelah kondisi membaik, saya berusaha kembali menyesuaikan diri dengan kegiatan perkuliahan dan mengejar materi yang belum sempat saya ikuti. Dari pengalaman tersebut, saya belajar bahwa menjalani perkuliahan membutuhkan kesiapan, kesabaran, dan kemampuan untuk menjaga keseimbangan antara belajar dan memperhatikan kondisi diri. Saya juga menyadari pentingnya berkomunikasi dengan teman atau dosen ketika mengalami kendala dalam mengikuti pembelajaran.</p>
+   <h3>Pengalaman Pertama Mengenal Simulasi Jaringan</h3>
+   <p>Salah satu pengalaman baru yang saya dapatkan selama belajar Teknologi Informasi adalah mengenal simulasi jaringan komputer. Sebelumnya, saya belum memahami bagaimana perangkat seperti komputer, switch, dan router dapat saling terhubung dalam sebuah jaringan. Ketika mulai menggunakan aplikasi simulasi jaringan, saya mendapatkan gambaran bahwa jaringan tidak hanya sekadar menghubungkan perangkat, tetapi juga membutuhkan pengaturan alamat IP, koneksi, dan konfigurasi yang tepat.</p>
+   <p>Pada awalnya, saya merasa perlu waktu untuk memahami fungsi setiap perangkat dan langkah-langkah konfigurasinya. Saya mulai mengenal proses menyusun topologi, menghubungkan perangkat, melakukan pengaturan dasar, serta mencoba menguji koneksi. Ketika hasilnya belum sesuai harapan, saya perlu memeriksa kembali susunan perangkat dan konfigurasi yang telah dibuat. Dari proses tersebut, saya belajar untuk lebih teliti, sabar, dan tidak takut mencoba kembali ketika mengalami kesalahan.</p>
+   <h3>Pengalaman Awal Belajar Python</h3>
+   <p>Selain simulasi jaringan, saya juga mulai mengenal pemrograman Python. Bagi saya, belajar Python merupakan pengalaman yang menarik karena saya mulai memahami bahwa komputer dapat menjalankan perintah sesuai instruksi yang ditulis melalui kode program. Pada awal belajar, saya berkenalan dengan cara menulis perintah sederhana, memahami penggunaan variabel, dan melihat bagaimana program menampilkan hasil.</p>
+   <p>Saya menyadari bahwa menulis kode membutuhkan ketelitian. Kesalahan kecil dalam penulisan dapat membuat program tidak berjalan sesuai keinginan. Terkadang saya perlu membaca ulang kode dan mencoba memperbaikinya agar hasilnya benar. Walaupun masih dalam tahap dasar, pengalaman ini membuat saya semakin penasaran untuk mempelajari pemrograman. Saya ingin terus berlatih agar nantinya dapat membuat program sederhana dan memahami bagaimana kode dapat digunakan untuk menyelesaikan suatu masalah.</p>
+   <h3>Mengenal Mata Kuliah Pengantar Keamanan</h3>
+   <p>Salah satu pembelajaran yang menarik perhatian saya adalah Pengantar Keamanan. Melalui materi ini, saya mulai memahami bahwa keamanan digital sangat dekat dengan aktivitas sehari-hari. Sebelumnya, saya lebih sering menggunakan internet untuk berkomunikasi, mencari informasi, dan menyelesaikan kebutuhan kuliah. Sekarang saya semakin menyadari bahwa setiap aktivitas tersebut perlu disertai kebiasaan menjaga keamanan.</p>
+   <p>Hal yang menarik bagi saya adalah pemahaman mengenai perlindungan informasi, kata sandi, privasi, autentikasi, dan risiko ketika menggunakan layanan digital. Saya belajar bahwa kata sandi sebaiknya tidak mudah ditebak dan tidak digunakan berulang pada banyak akun. Saya juga memahami manfaat autentikasi dua faktor, pentingnya memeriksa tautan sebelum membukanya, dan perlunya berhati-hati ketika diminta memberikan data pribadi.</p>
+   <p>Materi tersebut membuat saya berpikir bahwa keamanan bukan hanya tentang teknologi yang rumit. Kebiasaan sederhana seperti mengunci perangkat, memperbarui aplikasi, memeriksa pengirim pesan, dan tidak membagikan kode verifikasi dapat membantu melindungi diri sendiri maupun orang lain.</p>
+   <h3>Tantangan yang Saya Hadapi</h3>
+   <p>Setelah mulai mengenal keamanan siber, saya menjadi lebih sadar bahwa tidak semua informasi di internet dapat dipercaya. Saya juga berusaha lebih teliti ketika menerima pesan atau tautan yang tidak dikenal. Perubahan ini mungkin terlihat sederhana, tetapi menurut saya penting karena keamanan digital dimulai dari kebiasaan pengguna.</p>
+   <p>Tantangan selama perkuliahan adalah memahami materi baru, membagi waktu, dan menyesuaikan diri dengan cara belajar di perguruan tinggi. Beberapa topik membutuhkan latihan lebih banyak sebelum benar-benar dipahami. Untuk menghadapinya, saya berusaha mencatat bagian penting, mengulang materi, mengikuti petunjuk praktik, dan bertanya jika ada hal yang belum jelas. Saya ingin menjadikan tantangan sebagai kesempatan untuk memperbaiki cara belajar.</p>
+   <h3>Kesan, Pesan, Kritik, dan Saran</h3>
+   <p>Secara keseluruhan, saya bersyukur mendapatkan kesempatan untuk belajar di Unjaya. Saya berharap lingkungan kampus terus menjadi tempat yang mendukung mahasiswa untuk berkembang, baik dalam pengetahuan maupun keterampilan. Saya juga berharap kegiatan praktik, diskusi, seminar, dan pelatihan yang berhubungan dengan teknologi informasi dapat terus dikembangkan agar mahasiswa memperoleh wawasan yang lebih luas.</p>
+   <p>Pesan saya untuk program studi dan para dosen adalah semoga pendampingan belajar terus berjalan dengan baik, terutama ketika mahasiswa menghadapi materi yang baru. Penjelasan bertahap, contoh penerapan, dan kesempatan bertanya akan sangat membantu proses pembelajaran. Saran saya, kesempatan praktik dan pengenalan etika profesi dapat terus diperkuat sehingga mahasiswa memahami bahwa keterampilan teknis harus disertai tanggung jawab.</p>
+   <h3>Harapan untuk Masa Depan</h3>
+   <p>Harapan saya selama menjadi mahasiswa Teknologi Informasi Unjaya adalah dapat memahami ilmu yang dipelajari, meningkatkan kemampuan praktik, dan membangun kebiasaan belajar secara konsisten. Saya ingin terus mengenal bidang keamanan siber, memperluas wawasan, dan mengembangkan keterampilan yang dibutuhkan dalam dunia kerja.</p>
+   <p>Saya menyadari bahwa perjalanan ini masih panjang dan masih banyak hal yang harus dipelajari. Saya tidak ingin terburu-buru merasa sudah menguasai semuanya. Saya ingin menikmati proses, berani mencoba hal baru yang aman dan sesuai aturan, serta memperbaiki diri dari setiap pengalaman. Semoga ilmu yang saya dapatkan kelak tidak hanya bermanfaat bagi diri sendiri, tetapi juga dapat memberikan kontribusi positif bagi masyarakat dan Indonesia.</p>
+   <h3>Penutup</h3>
+   <p>Menjadi mahasiswa Teknologi Informasi Unjaya merupakan langkah awal bagi saya untuk mengenal dunia teknologi secara lebih luas, terutama keamanan siber. Setiap tugas, praktik, dan pengalaman selama perkuliahan memberikan pelajaran yang berharga. Saya berharap dapat terus bertumbuh, menjaga semangat belajar, dan menggunakan teknologi dengan bijak.</p>
+   <div class="callout"><strong>Belajar hari ini, melindungi masa depan. Hack4Defense!</strong></div>
+   <p class="note">Catatan untuk penyempurnaan: Bagian Pengantar Keamanan, tantangan, kesan dan pesan, kritik dan saran, serta harapan dan cita-cita masih dapat Anda tambahkan atau ubah agar semakin sesuai dengan pengalaman pribadi.</p>
+  </article>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">Tetap terhubung</div><h2>Terima kasih sudah berkunjung</h2><p>Website ini merupakan catatan perjalanan belajar saya. Semoga tulisan yang dibagikan dapat memberikan manfaat dan menambah wawasan.</p></div>
+  <div class="info-card"><strong>Nur Ain Hamka</strong><br><span class="muted">Mahasiswa Teknologi Informasi Unjaya · Angkatan 2026</span><p><a href="https://ti.unjaya.ac.id/" target="_blank" rel="noopener">Website resmi Program Studi Teknologi Informasi Unjaya ↗</a></p><p class="note">Untuk menjaga privasi, informasi kontak pribadi tidak ditampilkan pada website ini.</p></div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap footer-row"><div><strong>Cybersecurity Short Note by Nur’Ain</strong><br><span>Learning Today, Securing Tomorrow.</span></div><div>© 2026 Nur Ain Hamka · Universitas Jenderal Achmad Yani Yogyakarta.</div></div></footer>
+</body>
+</html>
